@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Políticas e Termos — Team Gorilas X BJJ</title>
+  <!-- Tailwind CSS CDN para garantir estilização idêntica de alta fidelidade offline -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            neutral: {
+              850: '#202020',
+              950: '#09090b',
+            }
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;900&family=Space+Grotesk:wght@500;700&display=swap');
+    body {
+      font-family: 'Inter', sans-serif;
+    }
+    .heading-font {
+      font-family: 'Space Grotesk', sans-serif;
+    }
+    /* Estilos personalizados para barra de rolagem */
+    ::-webkit-scrollbar {
+      width: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #09090b;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #27272a;
+      border-radius: 4px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #dc2626;
+    }
+  </style>
+</head>
+<body class="bg-neutral-950 text-neutral-300 min-h-screen flex flex-col selection:bg-red-600 selection:text-white">
+
+  <!-- Header principal do documento -->
+  <header class="border-b border-neutral-900 bg-neutral-950/80 backdrop-blur sticky top-0 z-50 py-4 px-6">
+    <div class="max-w-6xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-4">
+      <div class="flex items-center gap-3">
+        <div class="w-10 h-10 rounded-full bg-red-600/10 border-2 border-red-600 flex items-center justify-center text-red-500 font-bold heading-font tracking-tighter">
+          G
+        </div>
+        <div>
+          <h1 class="text-lg font-black text-white uppercase tracking-wider heading-font">Team Gorilas X BJJ</h1>
+          <p class="text-[10px] text-neutral-500 font-mono">PORTAL JURÍDICO OFICIAL &bull; DOCUMENTAÇÃO DE PRIVACIDADE</p>
+        </div>
+      </div>
+      
+      <!-- Seletor de visualização rápida na página estática -->
+      <div class="flex gap-2 bg-neutral-900 p-1 rounded-lg border border-neutral-800 text-xs font-bold">
+        <button onclick="scrollToSection('privacy')" class="px-3.5 py-1.5 rounded-md text-white bg-red-600 transition-all" id="btn-tab-privacy">
+          Política de Privacidade
+        </button>
+        <button onclick="scrollToSection('terms')" class="px-3.5 py-1.5 rounded-md text-neutral-400 hover:text-white transition-all" id="btn-tab-terms">
+          Termos de Serviço
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Banner Hero principal -->
+  <section class="relative overflow-hidden bg-gradient-to-b from-red-950/10 via-transparent to-transparent border-b border-neutral-900/60 py-12 px-6">
+    <div class="max-w-4xl mx-auto text-center space-y-3">
+      <span class="text-[10px] font-black tracking-widest text-red-500 uppercase px-3 py-1 rounded-full bg-red-950/20 border border-red-900/30 inline-block">
+        Conformidade com a LGPD & Transparência
+      </span>
+      <h2 class="text-3xl sm:text-4xl font-black text-white uppercase tracking-tight heading-font">Termos de Uso e Privacidade</h2>
+      <p class="text-xs sm:text-sm text-neutral-400 max-w-xl mx-auto leading-relaxed">
+        Este documento consolida as diretrizes operacionais, direitos, deveres e políticas de tratamento de dados pessoais aplicados a todos os alunos, professores e visitantes do ecossistema <strong>Team Gorilas X BJJ</strong>.
+      </p>
+    </div>
+  </section>
+
+  <!-- Conteúdo Principal em duas seções completas -->
+  <main class="max-w-5xl mx-auto px-6 py-12 flex-1 w-full space-y-16">
+    
+    <!-- 1. POLÍTICA DE PRIVACIDADE -->
+    <article id="privacy" class="scroll-mt-24 space-y-8 bg-neutral-900/20 border border-neutral-900 p-6 sm:p-10 rounded-2xl">
+      <div class="border-b border-neutral-800 pb-5">
+        <div class="flex items-center gap-3 text-red-500 mb-2">
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" class="w-6 h-6">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75m-3-7.036A11.959 11.959 0 013.598 6 11.99 11.99 0 003 9.749c0 5.592 3.824 10.29 9 11.623 5.176-1.332 9-6.03 9-11.622 0-1.31-.21-2.571-.598-3.751h-.152c-3.196 0-6.1-1.248-8.25-3.285z" />
+          </svg>
+          <h3 class="text-xl font-extrabold text-white uppercase tracking-widest heading-font">1. Política de Privacidade &mdash; Team Gorilas X BJJ</h3>
+        </div>
+        <p class="text-[11px] text-neutral-500 font-mono">Última atualização: 17 de Julho de 2026</p>
+      </div>
+
+      <div class="space-y-6 text-sm text-neutral-300 leading-relaxed">
+        <p>
+          A sua privacidade é extremamente importante para nós. Esta Política de Privacidade descreve como o aplicativo <strong>Team Gorilas X BJJ</strong> coleta, usa, armazena e protege as suas informações ao utilizar nossos serviços de rede social voltados para a integração entre professores e alunos de academia.
+        </p>
+
+        <!-- Subseção 1 -->
+        <div class="space-y-3">
+          <h4 class="font-bold text-sm text-white uppercase tracking-wider flex items-center gap-2">
+            <span class="w-1.5 h-1.5 bg-red-600 rounded-full"></span>
+            1. Informações que Coletamos
+          </h4>
+          <p class="text-neutral-400 text-xs">
+            Para fornecer uma experiência de rede social funcional, segura e personalizada, coletamos as seguintes informações:
+          </p>
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-4 pt-2">
+            <div class="bg-neutral-900/60 p-4 rounded-xl border border-neutral-850">
+              <span class="text-xs font-bold text-white uppercase tracking-wider block mb-1">Dados de Autenticação do Google</span>
+              <p class="text-xs text-neutral-400">
+                Quando você faz login no nosso aplicativo utilizando sua Conta do Google, coletamos informações básicas fornecidas por você através do escopo de autenticação do Google, especificamente seu nome completo, endereço de e-mail e foto de perfil.
+              </p>
+            </div>
+            <div class="bg-neutral-900/60 p-4 rounded-xl border border-neutral-850">
+              <span class="text-xs font-bold text-white uppercase tracking-wider block mb-1">Informações de Uso e Registro</span>
+              <p class="text-xs text-neutral-400">
+                Coletamos dados básicos gerados pela sua interação com o app, tais como publicações, interações entre alunos e professores, e registros de atividades físicas criados na rede social.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Subseção 2 -->
+        <div class="space-y-3">
+          <h4 class="font-bold text-sm text-white uppercase tracking-wider flex items-center gap-2">
+            <span class="w-1.5 h-1.5 bg-red-600 rounded-full"></span>
+            2. Como Utilizamos as suas Informações
+          </h4>
+          <p class="text-neutral-400 text-xs">
+            Usamos os dados coletados exclusivamente para as seguintes finalidades:
+          </p>
+          <ul class="space-y-2.5 bg-neutral-900/40 p-4 rounded-xl border border-neutral-850 text-xs text-neutral-300">
+            <li class="flex items-start gap-2">
+              <span class="text-red-500 font-mono mt-0.5">&bull;</span>
+              <span>Autenticar e identificar você com segurança na nossa plataforma.</span>
+            </li>
+            <li class="flex items-start gap-2">
+              <span class="text-red-500 font-mono mt-0.5">&bull;</span>
+              <span>Permitir que professores cadastrem novos alunos no sistema e acompanhem seu progresso.</span>
+            </li>
+            <li class="flex items-start gap-2">
+              <span class="text-red-500 font-mono mt-0.5">&bull;</span>
+              <span>Personalizar seu perfil na rede social do app utilizando seu nome e imagem de exibição.</span>
+            </li>
+            <li class="flex items-start gap-2">
+              <span class="text-red-500 font-mono mt-0.5">&bull;</span>
+              <span>Garantir a segurança da plataforma e prevenir fraudes ou acessos não autorizados.</span>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Subseção 3 -->
+        <div class="space-y-2">
+          <h4 class="font-bold text-sm text-white uppercase tracking-wider flex items-center gap-2">
+            <span class="w-1.5 h-1.5 bg-red-600 rounded-full"></span>
+            3. Compartilhamento de Dados
+          </h4>
+          <p class="text-neutral-400 text-xs leading-relaxed">
+            O <strong>Team Gorilas X BJJ</strong> não vende, aluga ou compartilha seus dados pessoais com terceiros para fins de marketing. Seus dados de e-mail, nome e perfil são compartilhados apenas internamente entre os membros cadastrados na plataforma (professores e alunos da sua respectiva academia) para viabilizar as interações da rede social.
+          </p>
+        </div>
+
+        <!-- Subseção 4 -->
+        <div class="space-y-2">
+          <h4 class="font-bold text-sm text-white uppercase tracking-wider flex items-center gap-2">
+            <span class="w-1.5 h-1.5 bg-red-600 rounded-full"></span>
+            4. Armazenamento e Segurança dos Dados
+          </h4>
+          <p class="text-neutral-400 text-xs leading-relaxed">
+            Seus dados são armazenados de forma segura utilizando a infraestrutura de nuvem do Google Firebase. Implementamos medidas técnicas e administrativas adequadas para proteger os seus dados pessoais contra perda, roubo, acesso não autorizado ou alteração.
+          </p>
+        </div>
+
+        <!-- Subseção 5 -->
+        <div class="space-y-2">
+          <h4 class="font-bold text-sm text-white uppercase tracking-wider flex items-center gap-2">
+            <span class="w-1.5 h-1.5 bg-red-600 rounded-full"></span>
+            5. Seus Direitos
+          </h4>
+          <p class="text-neutral-400 text-xs leading-relaxed">
+            Você possui total controle sobre seus dados. A qualquer momento, você pode solicitar a exclusão de sua conta e de todas as informações associadas a ela entrando em contato diretamente com o administrador do sistema através do e-mail de suporte: <a href="mailto:teamgorilasx@gmail.com" class="text-red-500 hover:underline font-bold">teamgorilasx@gmail.com</a>.
+          </p>
+        </div>
+
+        <!-- Subseção 6 -->
+        <div class="space-y-2">
+          <h4 class="font-bold text-sm text-white uppercase tracking-wider flex items-center gap-2">
+            <span class="w-1.5 h-1.5 bg-red-600 rounded-full"></span>
+            6. Alterações nesta Política de Privacidade
+          </h4>
+          <p class="text-neutral-400 text-xs leading-relaxed">
+            Podemos atualizar esta política periodicamente. Quando fizermos alterações significativas, atualizaremos a data de modificação no topo desta página. Recomendamos que você revise este documento regularmente.
+          </p>
+        </div>
+
+        <!-- Subseção 7 -->
+        <div class="space-y-2">
+          <h4 class="font-bold text-sm text-white uppercase tracking-wider flex items-center gap-2">
+            <span class="w-1.5 h-1.5 bg-red-600 rounded-full"></span>
+            7. Contato
+          </h4>
+          <p class="text-neutral-400 text-xs leading-relaxed">
+            Se você tiver dúvidas ou sugestões sobre esta Política de Privacidade, entre em contato conosco através do e-mail: <a href="mailto:teamgorilasx@gmail.com" class="text-red-500 hover:underline font-bold">teamgorilasx@gmail.com</a>.
+          </p>
+        </div>
+      </div>
+    </article>
+
+    <!-- 2. TERMOS DE SERVIÇO -->
+    <article id="terms" class="scroll-mt-24 space-y-8 bg-neutral-900/20 border border-neutral-900 p-6 sm:p-10 rounded-2xl">
+      <div class="border-b border-neutral-800 pb-5">
+        <div class="flex items-center gap-3 text-red-500 mb-2">
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" class="w-6 h-6">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 14.25v-2.625a3.375 3.375 0 00-3.375-3.375h-1.5A1.125 1.125 0 0113.5 7.125v-1.5a3.375 3.375 0 00-3.375-3.375H8.25m0 12.75h7.5m-7.5 3H12M10.5 2.25H5.625c-.621 0-1.125.504-1.125 1.125v17.25c0 .621.504 1.125 1.125 1.125h12.75c.621 0 1.125-.504 1.125-1.125V11.25a9 9 0 00-9-9z" />
+          </svg>
+          <h3 class="text-xl font-extrabold text-white uppercase tracking-widest heading-font">2. Termos de Serviço &mdash; Team Gorilas X BJJ</h3>
+        </div>
+        <p class="text-[11px] text-neutral-500 font-mono">Última atualização: 17 de Julho de 2026</p>
+      </div>
+
+      <div class="space-y-6 text-sm text-neutral-300 leading-relaxed">
+        <p>
+          Seja bem-vindo ao <strong>Team Gorilas X BJJ</strong>. Ao acessar e utilizar nosso aplicativo, você concorda em cumprir e estar vinculado aos seguintes Termos de Serviço. Leia-os com atenção antes de utilizar a plataforma.
+        </p>
+
+        <!-- Subseção 1 -->
+        <div class="space-y-2">
+          <h4 class="font-bold text-sm text-white uppercase tracking-wider flex items-center gap-2">
+            <span class="w-1.5 h-1.5 bg-red-600 rounded-full"></span>
+            1. Descrição do Serviço
+          </h4>
+          <p class="text-neutral-400 text-xs leading-relaxed">
+            O <strong>Team Gorilas X BJJ</strong> é uma plataforma de rede social fechada desenvolvida para conectar professores e alunos de academia, permitindo a autenticação segura via Google, o cadastro de novos membros pelos professores e a interação social voltada para treinos e atividades físicas.
+          </p>
+        </div>
+
+        <!-- Subseção 2 -->
+        <div class="space-y-2">
+          <h4 class="font-bold text-sm text-white uppercase tracking-wider flex items-center gap-2">
+            <span class="w-1.5 h-1.5 bg-red-600 rounded-full"></span>
+            2. Elegibilidade e Cadastro
+          </h4>
+          <p class="text-neutral-400 text-xs leading-relaxed">
+            Para utilizar o aplicativo, os usuários devem realizar a autenticação utilizando uma Conta do Google válida. Ao se registrar, você concorda em fornecer informações precisas e mantê-las atualizadas. Os professores possuem a responsabilidade de gerenciar as permissões e o cadastro de novos alunos no ambiente da respectiva academia.
+          </p>
+        </div>
+
+        <!-- Subseção 3 -->
+        <div class="space-y-3">
+          <h4 class="font-bold text-sm text-white uppercase tracking-wider flex items-center gap-2">
+            <span class="w-1.5 h-1.5 bg-red-600 rounded-full"></span>
+            3. Conduta do Usuário
+          </h4>
+          <p class="text-neutral-400 text-xs mb-2">
+            Ao utilizar nossa rede social, você se compromete a:
+          </p>
+          <ul class="space-y-2 bg-neutral-900/40 p-4 rounded-xl border border-neutral-850 text-xs text-neutral-300">
+            <li class="flex items-start gap-2">
+              <span class="text-red-500 font-mono mt-0.5">&bull;</span>
+              <span>Não publicar conteúdo ofensivo, difamatório, ilegal, preconceituoso ou que viole direitos de terceiros.</span>
+            </li>
+            <li class="flex items-start gap-2">
+              <span class="text-red-500 font-mono mt-0.5">&bull;</span>
+              <span>Não utilizar a plataforma para fins comerciais não autorizados ou spam.</span>
+            </li>
+            <li class="flex items-start gap-2">
+              <span class="text-red-500 font-mono mt-0.5">&bull;</span>
+              <span>Respeitar os demais alunos e professores da comunidade.</span>
+            </li>
+          </ul>
+          <p class="text-xs text-red-400 font-semibold bg-red-950/10 border border-red-950/20 p-3 rounded-lg mt-2">
+            &bull; Reservamo-nos o direito de suspender ou banir qualquer conta que viole estas regras de conduta sem aviso prévio.
+          </p>
+        </div>
+
+        <!-- Subseção 4 -->
+        <div class="space-y-2">
+          <h4 class="font-bold text-sm text-white uppercase tracking-wider flex items-center gap-2">
+            <span class="w-1.5 h-1.5 bg-red-600 rounded-full"></span>
+            4. Propriedade Intelectual
+          </h4>
+          <p class="text-neutral-400 text-xs leading-relaxed">
+            Todo o código-fonte, design, logotipos e interface do aplicativo <strong>Team Gorilas X BJJ</strong> pertencem aos desenvolvedores do projeto. Os conteúdos publicados pelos usuários (fotos de treino, textos, comentários) permanecem sob propriedade de seus respectivos autores, concedendo ao aplicativo uma licença de uso gratuita e não exclusiva para exibi-los dentro do ambiente da plataforma.
+          </p>
+        </div>
+
+        <!-- Subseção 5 -->
+        <div class="space-y-2">
+          <h4 class="font-bold text-sm text-white uppercase tracking-wider flex items-center gap-2">
+            <span class="w-1.5 h-1.5 bg-red-600 rounded-full"></span>
+            5. Limitação de Responsabilidade
+          </h4>
+          <p class="text-neutral-400 text-xs leading-relaxed">
+            O <strong>Team Gorilas X BJJ</strong> é fornecido "no estado em que se encontra", sem garantias de funcionamento ininterrupto ou livre de falhas. Não nos responsabilizamos por quaisquer lesões físicas ocorridas durante os treinos, danos indiretos ou perda de dados decorrentes do uso da nossa plataforma.
+          </p>
+        </div>
+
+        <!-- Subseção 6 -->
+        <div class="space-y-2">
+          <h4 class="font-bold text-sm text-white uppercase tracking-wider flex items-center gap-2">
+            <span class="w-1.5 h-1.5 bg-red-600 rounded-full"></span>
+            6. Rescisão
+          </h4>
+          <p class="text-neutral-400 text-xs leading-relaxed">
+            Você pode parar de usar o aplicativo a qualquer momento. Nós também reservamos o direito de encerrar ou suspender seu acesso aos nossos serviços imediatamente, sem aviso prévio ou responsabilidade, por qualquer motivo, incluindo, sem limitação, se você violar estes Termos.
+          </p>
+        </div>
+
+        <!-- Subseção 7 -->
+        <div class="space-y-2">
+          <h4 class="font-bold text-sm text-white uppercase tracking-wider flex items-center gap-2">
+            <span class="w-1.5 h-1.5 bg-red-600 rounded-full"></span>
+            7. Alterações nos Termos
+          </h4>
+          <p class="text-neutral-400 text-xs leading-relaxed">
+            Estes termos podem ser modificados a qualquer momento. Avisaremos sobre alterações significativas atualizando a data no topo deste documento. O uso contínuo da plataforma após as alterações constituirá sua aceitação dos novos termos.
+          </p>
+        </div>
+
+        <!-- Subseção 8 -->
+        <div class="space-y-2">
+          <h4 class="font-bold text-sm text-white uppercase tracking-wider flex items-center gap-2">
+            <span class="w-1.5 h-1.5 bg-red-600 rounded-full"></span>
+            8. Contato
+          </h4>
+          <p class="text-neutral-400 text-xs leading-relaxed">
+            Para dúvidas ou solicitações sobre estes Termos de Serviço, fale conosco através do e-mail: <a href="mailto:teamgorilasx@gmail.com" class="text-red-500 hover:underline font-bold">teamgorilasx@gmail.com</a>.
+          </p>
+        </div>
+      </div>
+    </article>
+
+  </main>
+
+  <!-- Rodapé corporativo -->
+  <footer class="border-t border-neutral-900 bg-neutral-950 py-6 text-center text-xs text-neutral-500 px-6">
+    <div class="max-w-6xl mx-auto flex flex-col md:flex-row justify-between items-center gap-4">
+      <p>&copy; 2026 Team Gorilas X BJJ. Todos os direitos reservados.</p>
+      <div class="flex gap-4 text-neutral-400">
+        <span class="hover:text-red-500 transition-colors">&bull; Compromisso de Dados</span>
+        <span class="hover:text-red-500 transition-colors">&bull; Suporte: teamgorilasx@gmail.com</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    function scrollToSection(id) {
+      const el = document.getElementById(id);
+      if (el) {
+        el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        
+        // Atualiza estilo dos botões
+        const btnPrivacy = document.getElementById('btn-tab-privacy');
+        const btnTerms = document.getElementById('btn-tab-terms');
+        
+        if (id === 'privacy') {
+          btnPrivacy.className = 'px-3.5 py-1.5 rounded-md text-white bg-red-600 transition-all';
+          btnTerms.className = 'px-3.5 py-1.5 rounded-md text-neutral-400 hover:text-white transition-all';
+        } else {
+          btnTerms.className = 'px-3.5 py-1.5 rounded-md text-white bg-red-600 transition-all';
+          btnPrivacy.className = 'px-3.5 py-1.5 rounded-md text-neutral-400 hover:text-white transition-all';
+        }
+      }
+    }
+  </script>
+</body>
+</html>
